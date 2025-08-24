@@ -25,7 +25,7 @@ Want to know what I'm up to?
 
 💬 Ask me about: Solidity, Web3 infrastructure, building a dev community, or the best jollof rice recipe (hint: it's a debate).
 
-📫 How to reach me: You can find me on LinkedIn or shoot me an email at adaorajiaku@gmail.com.
+📫 How to reach me: You can find me on LinkedIn, I'm super active on there these days.
 
 😄 Pronouns: She/Her
 

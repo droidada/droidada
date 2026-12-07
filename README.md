@@ -1,33 +1,31 @@
-## Hello visitor 👋
+### Hi, I'm Ada Orajiaku 👋
 
-Welcome to my GitHub page! The public repos here are where I mess around with cool stuff for fun. The projects that paid for my coffee ☕️ are mostly in private repositories. If you're interested in that work, check out my resume for the full story.
+**Blockchain Architect & Smart Contract Lead (Solidity, Rust & Soroban)**  
+Founder & CTO at [Atsur](https://atsur.art) | 13+ years building distributed systems, payment rails, and smart contracts for remote teams across the US, UK, Singapore, and Israel.
 
-I've worked on some incredible projects:
+> *Note: My core production smart contracts and payment infrastructure live in private organization repositories (`Atsur/provenance-onchain`, etc.). Public repositories and open-source contributions here reflect protocol experiments, tooling, and ecosystem work.*
 
-Atsur Technologies: A blockchain-based art registry that helps verify the authenticity of African art.
+---
 
-VTVL: A token management suite for Web3 founders. I helped build the smart contracts and backend infrastructure.
+### What I Build & Architect
 
-Agora Labs: A protocol to tokenize academic research.
+* **On-Chain Provenance & RWA Tokenization:** Designed `AtsurProvenance` and `AtsurActorRegistry` (Solidity, UUPS upgradeable proxies, 48h `TimelockController`, 2-of-3 Gnosis Safe governance) with 174 passing Hardhat and Foundry tests—verifying 6,000+ KYC-linked artworks across Polygon, Lisk, Hedera, and Stellar.
+* **Rust, Soroban & AI Agent Infrastructure:** Running a production settlement and fraud anomaly agent pairing a TypeScript reasoning core with a Rust MCP server (`rmcp`), alongside smart contract development in Rust and Soroban on Stellar.
+* **Payments, Royalties & Token Infrastructure:** Architected split-payment and cross-border settlement rails (Stripe Connect, Paystack), token vesting systems (VTVL), and academic research tokenization protocols (Agora Labs).
+* **Open Source & Community:** Contributor to [`modelcontextprotocol/servers`](https://github.com/modelcontextprotocol/servers) (PR #4606 migrating `mcp-server-git` to MCP Python SDK v2), Technology Lead at Akara Africa, and hackathon judge across ETH Enugu and Web3Lagos.
 
-My professional work includes architecting, leading, and building decentralized applications and scalable full-stack platforms for over a decade.
+---
 
-If you like what you see here, or if you're curious about my "unseen" work, feel free to connect! You'll find me building, learning, and probably thinking about the next big thing in Web3. ✨
+### Core Stack
 
-Want to know what I'm up to?
-🔭 I’m currently working on: Scaling the Atsur Technologies platform and making sure our smart contracts are more bulletproof than a superhero's shield.
+* **Smart Contracts:** Solidity, Foundry, Hardhat, UUPS Proxies, Gnosis Safe, Rust, Soroban SDK, WASM
+* **Systems & AI:** Rust (`rmcp`), Golang, TypeScript, Node.js, Python, MCP (Model Context Protocol)
+* **Cloud & Infra:** AWS (EKS), GCP, Azure, Docker, Cloudflare Workers/KV, CI/CD
 
-🌱 I’m currently learning: The wonderful, and sometimes maddening, world of Rust and the Solana ecosystem. I'm convinced it's the future (or at least a very fast part of it)!
+---
 
-👯 I’m looking to collaborate on: Any cool open-source Web3 projects, especially those focused on decentralized finance, real-world asset tokenization, or impact-driven tech in Africa.
+### Connect
 
-🤔 I’m looking for help with: Mastering the perfect Git rebase. My workflow is great until it's not. 😅
-
-💬 Ask me about: Solidity, Web3 infrastructure, building a dev community, or the best jollof rice recipe (hint: it's a debate).
-
-📫 How to reach me: You can find me on LinkedIn, I'm super active on there these days.
-
-😄 Pronouns: She/Her
-
-⚡ Fun fact: I once spent a year being a digital nomad, and it was an unforgettable experience. 
-
+* **LinkedIn:** [linkedin.com/in/droidada](https://linkedin.com/in/droidada)
+* **Email:** ada@atsur.art
+* **Timezone:** UTC+1 (Remote)
